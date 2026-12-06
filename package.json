@@ -62,11 +62,6 @@
       "artifactName": "Centralizador-Notas-${version}-${arch}-Portable.${ext}"
     },
     "compression": "maximum",
-    "electronLanguages": [
-      "es",
-      "es-419",
-      "en-US"
-    ],
     "asar": true
   }
 }
