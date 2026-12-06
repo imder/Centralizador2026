@@ -1,0 +1,151 @@
+/* Complementos del Centralizador (se apoya en styles.css de la app de asistencia) */
+.seg{display:flex;border:1px solid var(--green);border-radius:8px;overflow:hidden}
+.seg button{background:#fff;color:var(--green);border:0;padding:8px 14px;font-size:14px;font-weight:700;cursor:pointer;border-right:1px solid var(--green)}
+.seg button:last-child{border-right:0}
+.seg button.on{background:var(--green);color:#fff}
+.grid th.col.sumh{background:#eef2ff}
+.grid th.col.sumh span{color:#222}
+.grid td.cell{cursor:pointer}
+.grid td.cell.pend{background:#ececec}
+.grid td.sum.low{color:#b3261e}
+.grid tbody tr:nth-child(even) td.sum{background:#f6f8ff}
+.legend{font-size:11px;color:#666;padding:6px 10px;background:#fff;border-top:1px solid #dde3d8}
+.acard{background:#fff;border:1px solid #dde3d8;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.atop{font-size:15px}.atop small{color:#777;font-weight:400}
+.adoc{font-size:13px;color:#444}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;font-weight:700;padding:4px 10px;border-radius:14px;background:#eee;color:#777}
+.chip.ok{background:var(--green-l);color:var(--green)}
+label.chip.pick{display:inline-flex;align-items:center;gap:4px;cursor:pointer;background:var(--green-l);color:var(--green)}
+label.chip.pick.off{background:#eee;color:#999}
+#dlgForm label.chip input{width:auto}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;font-size:11px;color:#555}
+.kpis span{display:block;font-size:22px;font-weight:800;color:var(--green)}
+.tw{overflow:auto}
+table.mini{border-collapse:collapse;width:100%;font-size:13px}
+.mini th,.mini td{border-bottom:1px solid #e6ebe2;padding:6px 4px;text-align:center}
+.mini th{background:var(--green-l);position:sticky;top:0}
+.mini .l{text-align:left}.mini .small{font-size:11px;color:#555}.mini .low{color:#b3261e;font-weight:700}
+.rude{display:block;font-size:11px;color:#777}
+.stu.ret .rude{color:#4a1347}
+.clist{display:flex;flex-direction:column;gap:6px;max-height:55vh;overflow:auto}
+.clist button{text-align:left;padding:12px;border:1px solid #dde3d8;border-radius:10px;background:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.clist button small{display:block;font-weight:400;font-size:12px;color:#666}
+.clist button.cur{background:var(--green-l);border-color:var(--green)}
+#dlgForm label.chk{flex-direction:row;align-items:center;gap:8px;font-size:14px;color:#222}
+#dlgForm label.chk input{width:auto}
+.hint2{font-size:13px!important;color:#555}
+.val{border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.4;display:flex;flex-direction:column;gap:4px}
+.val.pend{background:#f1f1f1;color:#555}
+.val.ok{background:#e2f6e6;color:#14532d}
+.val.warn{background:#fff4d6;color:#7a5200}
+.val.err{background:#fde8e6;color:#8c1d18}
+.val .e{font-weight:600}
+
+/* resaltado de notas: >100 verde · <35 amarillo · =50 gris · <51 rojo */
+.grid tbody tr td.n-r{background:#FF7D7D!important;color:#fff!important}
+.grid tbody tr td.n-y{background:#FFFF00!important;color:#000!important}
+.grid tbody tr td.n-g{background:#595959!important;color:#fff!important}
+.grid tbody tr td.n-v{background:#66FF66!important;color:#000!important}
+.lg{display:inline-block;min-width:34px;text-align:center;padding:1px 6px;border-radius:4px;font-weight:700;border:1px solid #aaa}
+.lg.n-r{background:#FF7D7D;color:#fff}.lg.n-y{background:#FFFF00;color:#000}.lg.n-g{background:#595959;color:#fff}.lg.n-v{background:#66FF66;color:#000}
+.grid td.cell.pend{background:#ececec}
+
+/* vista general (como el centralizador original) */
+.grid.gen{font-size:12px}
+.grid.gen thead th{height:auto;vertical-align:middle;padding:3px 4px;line-height:1.15}
+.grid.gen thead tr:nth-child(1) th.g1,.grid.gen thead tr:nth-child(1) th.gs{top:0}
+.grid.gen thead th.g1{height:46px;font-size:11px;background:var(--green-l);color:#1f2a1f;white-space:normal;min-width:164px}
+.grid.gen thead th.g1.inv{background:#d9d9d9}
+.grid.gen thead tr:nth-child(2) th{top:46px;height:34px;font-size:10px;font-weight:600;background:#fdf3e1;color:#333;white-space:normal}
+.grid.gen thead tr:nth-child(3) th{top:80px;height:22px;font-size:11px;background:#fff;color:#1d5fa8}
+.grid.gen thead th.g3.pr{background:#eef2ff}
+.grid.gen thead th.gs{background:#eef2ff;color:#222;font-size:11px;min-width:58px;white-space:normal}
+.grid.gen thead th.corner{top:0}
+.grid.gen td.cell{min-width:40px;width:40px;height:28px}
+.grid.gen td.cell.pr{font-weight:800;border-right:2px solid #8aa97a}
+.grid.gen td.sum{min-width:58px;width:58px}
+
+/* columnas de áreas intercaladas (vista general): celeste / blanco. Los colores de nota y de retirado mandan. */
+.grid.gen tbody td.ca,.grid.gen thead th.ca{background:#BDFFFF}
+.grid.gen tbody td.cb,.grid.gen thead th.cb{background:#fff}
+.grid.gen thead th.g3.pr{background:inherit}
+.grid.gen thead th.ca.g3,.grid.gen thead th.ca.g2,.grid.gen thead th.ca.g1{background:#BDFFFF}
+.grid.gen thead th.cb.g3,.grid.gen thead th.cb.g2,.grid.gen thead th.cb.g1{background:#fff}
+.grid.gen tbody td.pr{border-right:2px solid #8aa97a}
+.grid.gen td.vernom{cursor:pointer}
+.grid.gen td.vernom:hover{text-decoration:underline}
+.grid-wrap.locked td.cell{cursor:default}
+.lockbtn.on{background:#fff4d6;color:#7a5200;border-color:#d9a400}
+/* ventana de estudiante */
+.modw{max-height:calc(100dvh - 250px);outline:none}
+.modw:focus,.modw:focus-visible{outline:none}
+.hlt td{padding:4px}
+.hlt td.l{line-height:1.15}
+.hlt tfoot td,.mini tr.tot td{position:static}
+.hlt td.n-r{background:#FF7D7D!important;color:#fff!important}
+.hlt td.n-y{background:#FFFF00!important;color:#000!important}
+.hlt td.n-g{background:#595959!important;color:#fff!important}
+.hlt td.n-v{background:#66FF66!important;color:#000!important}
+.mini td small{display:block;font-size:10px;color:#777;font-weight:400}
+.mini td.pr{border-left:2px solid #8aa97a;font-weight:800}
+.mini tr.tot td{background:#eef2ff;font-weight:700}
+.mini tr.tot td.l{background:#eef2ff}
+.legend2{font-size:11px;color:#666}
+.actions .grow{flex:1}
+
+
+/* ---- Centralizador: letra +2 y celdas de notas más angostas ---- */
+.grid{font-size:15px}
+@media (min-width:900px){.grid{font-size:16px}}
+.grid th.col span{font-size:14px}
+.grid thead th,.grid thead .c-n,.grid thead .c-name{height:140px}
+.grid td.cell{min-width:32px;width:32px}
+.grid th.col{min-width:32px;width:32px}
+.grid td.sum,.grid th.sum{min-width:50px;width:50px;font-size:14px}
+.grid .c-name{min-width:280px}
+.legend{font-size:13px}
+.lg{font-size:13px}
+/* vista general */
+.grid.gen{font-size:14px}
+@media (min-width:900px){.grid.gen{font-size:15px}}
+.grid.gen thead th.g1{height:54px;font-size:13px;min-width:132px}
+.grid.gen thead tr:nth-child(2) th{top:54px;height:40px;font-size:12px}
+.grid.gen thead tr:nth-child(3) th{top:94px;height:26px;font-size:13px}
+.grid.gen thead th.gs{font-size:13px;min-width:56px}
+.grid.gen td.cell{min-width:33px;width:33px;height:30px}
+.grid.gen td.sum{min-width:56px;width:56px}
+/* ventana de estudiante: letra +2 y más ancha (nombres de área completos) */
+dialog.wide{width:min(660px,96vw)}
+dialog.wide #dlgForm h3{font-size:20px}
+dialog.wide #dlgForm p.stat{font-size:14px}
+.modw{font-size:15px}
+.modw table.mini{font-size:16px}
+.mini td small{font-size:12px}
+.legend2{font-size:13px}
+dialog.wide .btn{font-size:16px;padding:10px 16px}
+.modw{max-height:calc(100dvh - 230px)}
+.modw .mini tr.tot td{position:sticky;bottom:0;z-index:2;background:#eef2ff;border-top:2px solid #8aa97a}
+.hlt td{padding:3px 4px}
+
+/* encabezados de resumen girados hacia arriba (vista general) */
+.grid.gen thead th.gs{min-width:42px;width:42px;padding:4px 0;vertical-align:bottom}
+.grid.gen thead th.gs span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-size:14px;font-weight:700;color:#222;max-height:none}
+.grid.gen td.sum{min-width:42px;width:42px}
+/* ventana de estudiante: aún más grande */
+dialog.wide{width:min(780px,97vw)}
+dialog.wide #dlgForm h3{font-size:23px}
+dialog.wide #dlgForm p.stat{font-size:16px}
+.modw{max-height:calc(100dvh - 190px)}
+.modw table.mini{font-size:18px}
+.modw .mini th{font-size:17px}
+.mini td small{font-size:13px}
+dialog.wide .btn{font-size:18px;padding:11px 18px}
+.hlt td{padding:4px 6px}
+
+.grid.gen thead th.gobs{min-width:150px;width:150px;font-size:13px;vertical-align:bottom}
+.grid.gen td.obsg{background:#fff;min-width:150px;max-width:220px;font-size:12px;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.obsl{display:block;margin-top:10px;font-weight:600}
+.obsl textarea{width:100%;box-sizing:border-box;margin-top:4px;font:inherit;font-size:15px;padding:8px;border:1px solid #bbb;border-radius:8px;resize:vertical}
+
+.grid.gen tbody tr.retirado td.obsg{background:#e49edd!important}

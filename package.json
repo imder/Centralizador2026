@@ -1,0 +1,72 @@
+{
+  "name": "centralizador-notas",
+  "productName": "Centralizador de Notas",
+  "version": "1.0.0",
+  "description": "Centralizador de notas de Secundaria (aplicación de escritorio)",
+  "author": "Unidad Educativa",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64",
+    "dist32": "electron-builder --win --ia32"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "23.6.0"
+  },
+  "build": {
+    "appId": "bo.centralizador.notas",
+    "productName": "Centralizador de Notas",
+    "copyright": "Centralizador de Notas",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "server.js",
+      "package.json",
+      "app/**/*",
+      "build/icon.png"
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Centralizador de Notas",
+      "language": "3082",
+      "artifactName": "Centralizador-Notas-${version}-${arch}-Instalador.${ext}"
+    },
+    "portable": {
+      "artifactName": "Centralizador-Notas-${version}-${arch}-Portable.${ext}"
+    },
+    "compression": "maximum",
+    "electronLanguages": [
+      "es",
+      "es-419",
+      "en-US"
+    ],
+    "asar": true
+  }
+}
